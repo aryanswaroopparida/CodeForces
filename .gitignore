@@ -1,2 +1,4 @@
 *.pdf
 Icon
+*.vscode
+*.DS_Store
